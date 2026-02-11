@@ -1,0 +1,96 @@
+.property-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.property-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.property-header h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.property-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.property-content {
+  padding: 25px;
+}
+
+.property-content h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.property-content p {
+  color: #666;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.property-price {
+  font-size: 24px;
+  color: #667eea;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.property-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.property-actions a {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid #667eea;
+}
+
+.buyer-btn {
+  background: #667eea;
+  color: white;
+}
+
+.buyer-btn:hover {
+  background: white;
+  color: #667eea;
+}
+
+.agent-btn {
+  background: white;
+  color: #667eea;
+  border-color: #764ba2;
+}
+
+.agent-btn:hover {
+  background: #764ba2;
+  color: white;
+}
