@@ -5,6 +5,9 @@
 
 The platform is built using the **MERN Stack (MongoDB, Express, React, Node.js)**, with **Socket.io** for real-time communication and **WebRTC** for secure, low-latency live video streaming.
 
+<img src="https://github.com/Aryan-Tiwari-11/Virtual-open-house/blob/main/frontend/public/open%20house.png" alt="">
+<img src="https://github.com/Aryan-Tiwari-11/Virtual-open-house/blob/main/frontend/public/create%20showcase.png" alt="">
+<img src="https://github.com/Aryan-Tiwari-11/Virtual-open-house/blob/main/frontend/public/signup.png" alt="">
 ---
 
 ## 🚀 Key Features
